@@ -1,0 +1,147 @@
+source_sheet,group,item,fiscal_year,value,unit,flag,source_row,comparable_segment
+REVENUE DETAIL,Passenger revenue by region,Europe,2016,10617.2,EUR mn,,14,
+REVENUE DETAIL,Passenger revenue by region,Europe,2017,11814.0,EUR mn,,14,
+REVENUE DETAIL,Passenger revenue by region,Europe,2018,12105.6,EUR mn,,14,
+REVENUE DETAIL,Passenger revenue by region,Europe,2019,12227.6,EUR mn,,14,
+REVENUE DETAIL,Passenger revenue by region,Europe,2020,3335.2,EUR mn,,14,
+REVENUE DETAIL,Passenger revenue by region,Europe,2021,4052.4,EUR mn,,14,
+REVENUE DETAIL,Passenger revenue by region,Europe,2022,10049.6,EUR mn,,14,
+REVENUE DETAIL,Passenger revenue by region,Europe,2023,12328.8,EUR mn,,14,
+REVENUE DETAIL,Passenger revenue by region,North America,2016,6032.5,EUR mn,,15,
+REVENUE DETAIL,Passenger revenue by region,North America,2017,6712.5,EUR mn,,15,
+REVENUE DETAIL,Passenger revenue by region,North America,2018,6810.0,EUR mn,,15,
+REVENUE DETAIL,Passenger revenue by region,North America,2019,6947.5,EUR mn,,15,
+REVENUE DETAIL,Passenger revenue by region,North America,2020,1895.0,EUR mn,,15,
+REVENUE DETAIL,Passenger revenue by region,North America,2021,2302.5,EUR mn,,15,
+REVENUE DETAIL,Passenger revenue by region,North America,2022,5710.0,EUR mn,,15,
+REVENUE DETAIL,Passenger revenue by region,North America,2023,7005.0,EUR mn,,15,
+REVENUE DETAIL,Passenger revenue by region,Asia/Pacific,2016,4102.1,EUR mn,,16,
+REVENUE DETAIL,Passenger revenue by region,Asia/Pacific,2017,4564.5,EUR mn,,16,
+REVENUE DETAIL,Passenger revenue by region,Asia/Pacific,2018,4630.8,EUR mn,,16,
+REVENUE DETAIL,Passenger revenue by region,Asia/Pacific,2019,4724.3,EUR mn,,16,
+REVENUE DETAIL,Passenger revenue by region,Asia/Pacific,2020,1288.6,EUR mn,,16,
+REVENUE DETAIL,Passenger revenue by region,Asia/Pacific,2021,1565.7,EUR mn,,16,
+REVENUE DETAIL,Passenger revenue by region,Asia/Pacific,2022,3882.8,EUR mn,,16,
+REVENUE DETAIL,Passenger revenue by region,Asia/Pacific,2023,4763.4,EUR mn,,16,
+REVENUE DETAIL,Passenger revenue by region,Middle East,2016,1206.5,EUR mn,,17,
+REVENUE DETAIL,Passenger revenue by region,Middle East,2017,1342.5,EUR mn,,17,
+REVENUE DETAIL,Passenger revenue by region,Middle East,2018,1362.0,EUR mn,,17,
+REVENUE DETAIL,Passenger revenue by region,Middle East,2019,1389.5,EUR mn,,17,
+REVENUE DETAIL,Passenger revenue by region,Middle East,2020,379.0,EUR mn,,17,
+REVENUE DETAIL,Passenger revenue by region,Middle East,2021,460.5,EUR mn,,17,
+REVENUE DETAIL,Passenger revenue by region,Middle East,2022,1142.0,EUR mn,,17,
+REVENUE DETAIL,Passenger revenue by region,Middle East,2023,1401.0,EUR mn,,17,
+REVENUE DETAIL,Passenger revenue by region,Africa,2016,965.2,EUR mn,,18,
+REVENUE DETAIL,Passenger revenue by region,Africa,2017,1074.0,EUR mn,,18,
+REVENUE DETAIL,Passenger revenue by region,Africa,2018,1089.6,EUR mn,,18,
+REVENUE DETAIL,Passenger revenue by region,Africa,2019,1111.6,EUR mn,,18,
+REVENUE DETAIL,Passenger revenue by region,Africa,2020,303.2,EUR mn,,18,
+REVENUE DETAIL,Passenger revenue by region,Africa,2021,368.4,EUR mn,,18,
+REVENUE DETAIL,Passenger revenue by region,Africa,2022,913.6,EUR mn,,18,
+REVENUE DETAIL,Passenger revenue by region,Africa,2023,1120.8,EUR mn,,18,
+REVENUE DETAIL,Passenger revenue by region,Central/South America,2016,1206.5,EUR mn,,19,
+REVENUE DETAIL,Passenger revenue by region,Central/South America,2017,1342.5,EUR mn,,19,
+REVENUE DETAIL,Passenger revenue by region,Central/South America,2018,1362.0,EUR mn,,19,
+REVENUE DETAIL,Passenger revenue by region,Central/South America,2019,1389.5,EUR mn,,19,
+REVENUE DETAIL,Passenger revenue by region,Central/South America,2020,379.0,EUR mn,,19,
+REVENUE DETAIL,Passenger revenue by region,Central/South America,2021,460.5,EUR mn,,19,
+REVENUE DETAIL,Passenger revenue by region,Central/South America,2022,1142.0,EUR mn,,19,
+REVENUE DETAIL,Passenger revenue by region,Central/South America,2023,1401.0,EUR mn,,19,
+REVENUE DETAIL,Passenger revenue by region,Total passenger revenue,2016,24130.0,EUR mn,,21,
+REVENUE DETAIL,Passenger revenue by region,Total passenger revenue,2017,26850.0,EUR mn,,21,
+REVENUE DETAIL,Passenger revenue by region,Total passenger revenue,2018,27240.0,EUR mn,,21,
+REVENUE DETAIL,Passenger revenue by region,Total passenger revenue,2019,27790.0,EUR mn,,21,
+REVENUE DETAIL,Passenger revenue by region,Total passenger revenue,2020,7580.0,EUR mn,,21,
+REVENUE DETAIL,Passenger revenue by region,Total passenger revenue,2021,9210.0,EUR mn,,21,
+REVENUE DETAIL,Passenger revenue by region,Total passenger revenue,2022,22840.0,EUR mn,,21,
+REVENUE DETAIL,Passenger revenue by region,Total passenger revenue,2023,28020.0,EUR mn,,21,
+COST DETAIL,Operating metrics,Passengers carried (mn),2016,109.7,mn,,23,
+COST DETAIL,Operating metrics,Passengers carried (mn),2017,130.0,mn,,23,
+COST DETAIL,Operating metrics,Passengers carried (mn),2018,142.3,mn,,23,
+COST DETAIL,Operating metrics,Passengers carried (mn),2019,145.2,mn,,23,
+COST DETAIL,Operating metrics,Passengers carried (mn),2020,36.4,mn,,23,
+COST DETAIL,Operating metrics,Passengers carried (mn),2021,46.9,mn,,23,
+COST DETAIL,Operating metrics,Passengers carried (mn),2022,101.8,mn,,23,
+COST DETAIL,Operating metrics,Passengers carried (mn),2023,122.9,mn,,23,
+COST DETAIL,Operating metrics,"Available seat-km, ASK (bn)",2016,286.0,bn,,24,
+COST DETAIL,Operating metrics,"Available seat-km, ASK (bn)",2017,323.0,bn,,24,
+COST DETAIL,Operating metrics,"Available seat-km, ASK (bn)",2018,350.0,bn,,24,
+COST DETAIL,Operating metrics,"Available seat-km, ASK (bn)",2019,359.0,bn,,24,
+COST DETAIL,Operating metrics,"Available seat-km, ASK (bn)",2020,127.0,bn,,24,
+COST DETAIL,Operating metrics,"Available seat-km, ASK (bn)",2021,153.0,bn,,24,
+COST DETAIL,Operating metrics,"Available seat-km, ASK (bn)",2022,288.0,bn,,24,
+COST DETAIL,Operating metrics,"Available seat-km, ASK (bn)",2023,344.0,bn,,24,
+COST DETAIL,Operating metrics,"Revenue passenger-km, RPK (bn)",2016,226.0,bn,,25,
+COST DETAIL,Operating metrics,"Revenue passenger-km, RPK (bn)",2017,261.0,bn,,25,
+COST DETAIL,Operating metrics,"Revenue passenger-km, RPK (bn)",2018,284.0,bn,,25,
+COST DETAIL,Operating metrics,"Revenue passenger-km, RPK (bn)",2019,297.0,bn,,25,
+COST DETAIL,Operating metrics,"Revenue passenger-km, RPK (bn)",2020,80.0,bn,,25,
+COST DETAIL,Operating metrics,"Revenue passenger-km, RPK (bn)",2021,94.0,bn,,25,
+COST DETAIL,Operating metrics,"Revenue passenger-km, RPK (bn)",2022,229.0,bn,,25,
+COST DETAIL,Operating metrics,"Revenue passenger-km, RPK (bn)",2023,285.0,bn,,25,
+COST DETAIL,Operating metrics,Passenger load factor (RPK / ASK),2016,0.79,bn,,26,
+COST DETAIL,Operating metrics,Passenger load factor (RPK / ASK),2017,0.8079999999999999,bn,,26,
+COST DETAIL,Operating metrics,Passenger load factor (RPK / ASK),2018,0.8109999999999999,bn,,26,
+COST DETAIL,Operating metrics,Passenger load factor (RPK / ASK),2019,0.8270000000000001,bn,,26,
+COST DETAIL,Operating metrics,Passenger load factor (RPK / ASK),2020,0.63,bn,,26,
+COST DETAIL,Operating metrics,Passenger load factor (RPK / ASK),2021,0.614,bn,,26,
+COST DETAIL,Operating metrics,Passenger load factor (RPK / ASK),2022,0.795,bn,,26,
+COST DETAIL,Operating metrics,Passenger load factor (RPK / ASK),2023,0.828,bn,,26,
+COST DETAIL,Operating metrics,Employees (year-end),2016,124300.0,count,,27,
+COST DETAIL,Operating metrics,Employees (year-end),2017,129400.0,count,,27,
+COST DETAIL,Operating metrics,Employees (year-end),2018,135500.0,count,,27,
+COST DETAIL,Operating metrics,Employees (year-end),2019,138400.0,count,,27,
+COST DETAIL,Operating metrics,Employees (year-end),2020,110100.0,count,,27,
+COST DETAIL,Operating metrics,Employees (year-end),2021,105300.0,count,,27,
+COST DETAIL,Operating metrics,Employees (year-end),2022,109500.0,count,,27,
+COST DETAIL,Operating metrics,Employees (year-end),2023,96700.0,count,,27,
+COST DETAIL,Operating metrics,Revenue per employee (EUR '000),2016,264.1,EUR thousand,,28,
+COST DETAIL,Operating metrics,Revenue per employee (EUR '000),2017,279.0,EUR thousand,,28,
+COST DETAIL,Operating metrics,Revenue per employee (EUR '000),2018,272.0,EUR thousand,,28,
+COST DETAIL,Operating metrics,Revenue per employee (EUR '000),2019,275.6,EUR thousand,,28,
+COST DETAIL,Operating metrics,Revenue per employee (EUR '000),2020,131.9,EUR thousand,,28,
+COST DETAIL,Operating metrics,Revenue per employee (EUR '000),2021,156.3,EUR thousand,,28,
+COST DETAIL,Operating metrics,Revenue per employee (EUR '000),2022,293.4,EUR thousand,,28,
+COST DETAIL,Operating metrics,Revenue per employee (EUR '000),2023,374.9,EUR thousand,,28,
+SEGMENTS,Reported segments FY2016-FY2020,Network Airlines,2016,20027.9,EUR mn,,6,Passenger Airlines
+SEGMENTS,Reported segments FY2016-FY2020,Network Airlines,2017,22285.5,EUR mn,,6,Passenger Airlines
+SEGMENTS,Reported segments FY2016-FY2020,Network Airlines,2018,22609.2,EUR mn,,6,Passenger Airlines
+SEGMENTS,Reported segments FY2016-FY2020,Network Airlines,2019,23065.7,EUR mn,,6,Passenger Airlines
+SEGMENTS,Reported segments FY2016-FY2020,Network Airlines,2020,6291.4,EUR mn,,6,Passenger Airlines
+SEGMENTS,Reported segments FY2016-FY2020,Eurowings,2016,4102.1,EUR mn,,7,Passenger Airlines
+SEGMENTS,Reported segments FY2016-FY2020,Eurowings,2017,4564.5,EUR mn,,7,Passenger Airlines
+SEGMENTS,Reported segments FY2016-FY2020,Eurowings,2018,4630.8,EUR mn,,7,Passenger Airlines
+SEGMENTS,Reported segments FY2016-FY2020,Eurowings,2019,4724.3,EUR mn,,7,Passenger Airlines
+SEGMENTS,Reported segments FY2016-FY2020,Eurowings,2020,1288.6,EUR mn,,7,Passenger Airlines
+SEGMENTS,Reported segments FY2016-FY2020,Logistics,2016,2080.0,EUR mn,,8,Logistics
+SEGMENTS,Reported segments FY2016-FY2020,Logistics,2017,2540.0,EUR mn,,8,Logistics
+SEGMENTS,Reported segments FY2016-FY2020,Logistics,2018,2710.0,EUR mn,,8,Logistics
+SEGMENTS,Reported segments FY2016-FY2020,Logistics,2019,2450.0,EUR mn,,8,Logistics
+SEGMENTS,Reported segments FY2016-FY2020,Logistics,2020,2750.0,EUR mn,,8,Logistics
+SEGMENTS,Reported segments FY2016-FY2020,MRO,2016,3340.0,EUR mn,,9,MRO
+SEGMENTS,Reported segments FY2016-FY2020,MRO,2017,3580.0,EUR mn,,9,MRO
+SEGMENTS,Reported segments FY2016-FY2020,MRO,2018,3870.0,EUR mn,,9,MRO
+SEGMENTS,Reported segments FY2016-FY2020,MRO,2019,4640.0,EUR mn,,9,MRO
+SEGMENTS,Reported segments FY2016-FY2020,MRO,2020,2680.0,EUR mn,,9,MRO
+SEGMENTS,Reported segments FY2016-FY2020,Catering,2016,2540.0,EUR mn,,10,Catering (discontinued)
+SEGMENTS,Reported segments FY2016-FY2020,Catering,2017,2420.0,EUR mn,,10,Catering (discontinued)
+SEGMENTS,Reported segments FY2016-FY2020,Catering,2018,2350.0,EUR mn,,10,Catering (discontinued)
+SEGMENTS,Reported segments FY2016-FY2020,Catering,2019,2540.0,EUR mn,,10,Catering (discontinued)
+SEGMENTS,Reported segments FY2016-FY2020,Catering,2020,1090.0,EUR mn,,10,Catering (discontinued)
+SEGMENTS,Reported segments FY2016-FY2020,Other,2016,740.0,EUR mn,,11,Additional Businesses
+SEGMENTS,Reported segments FY2016-FY2020,Other,2017,710.0,EUR mn,,11,Additional Businesses
+SEGMENTS,Reported segments FY2016-FY2020,Other,2018,690.0,EUR mn,,11,Additional Businesses
+SEGMENTS,Reported segments FY2016-FY2020,Other,2019,720.0,EUR mn,,11,Additional Businesses
+SEGMENTS,Reported segments FY2016-FY2020,Other,2020,420.0,EUR mn,,11,Additional Businesses
+SEGMENTS,Reported segments FY2021 onward,Passenger Airlines,2021,9210.0,EUR mn,,14,Passenger Airlines
+SEGMENTS,Reported segments FY2021 onward,Passenger Airlines,2022,22840.0,EUR mn,,14,Passenger Airlines
+SEGMENTS,Reported segments FY2021 onward,Passenger Airlines,2023,28020.0,EUR mn,,14,Passenger Airlines
+SEGMENTS,Reported segments FY2021 onward,Logistics,2021,3790.0,EUR mn,,15,Logistics
+SEGMENTS,Reported segments FY2021 onward,Logistics,2022,4610.0,EUR mn,,15,Logistics
+SEGMENTS,Reported segments FY2021 onward,Logistics,2023,2930.0,EUR mn,,15,Logistics
+SEGMENTS,Reported segments FY2021 onward,MRO,2021,3110.0,EUR mn,,16,MRO
+SEGMENTS,Reported segments FY2021 onward,MRO,2022,4200.0,EUR mn,,16,MRO
+SEGMENTS,Reported segments FY2021 onward,MRO,2023,4780.0,EUR mn,,16,MRO
+SEGMENTS,Reported segments FY2021 onward,Additional Businesses,2021,350.0,EUR mn,,17,Additional Businesses
+SEGMENTS,Reported segments FY2021 onward,Additional Businesses,2022,480.0,EUR mn,,17,Additional Businesses
+SEGMENTS,Reported segments FY2021 onward,Additional Businesses,2023,520.0,EUR mn,,17,Additional Businesses
