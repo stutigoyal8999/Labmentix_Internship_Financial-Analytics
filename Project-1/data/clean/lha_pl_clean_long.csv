@@ -1,0 +1,257 @@
+fiscal_year,period_end,line_item,line_item_raw,row_type,unit,value,flag,revenue_basis,excel_row,footnote
+2016,2016-12-31,Passenger,Passenger,line,EUR mn,24130.0,,incl. Catering,11,
+2017,2017-12-31,Passenger,Passenger,line,EUR mn,26850.0,,incl. Catering,11,
+2018,2018-12-31,Passenger,Passenger,line,EUR mn,27240.0,,incl. Catering,11,
+2019,2019-12-31,Passenger,Passenger,line,EUR mn,27790.0,,incl. Catering,11,
+2020,2020-12-31,Passenger,Passenger,line,EUR mn,7580.0,,incl. Catering,11,
+2021,2021-12-31,Passenger,Passenger,line,EUR mn,9210.0,,excl. Catering,11,
+2022,2022-12-31,Passenger,Passenger,line,EUR mn,22840.0,,excl. Catering,11,
+2023,2023-12-31,Passenger,Passenger,line,EUR mn,28020.0,,excl. Catering,11,
+2016,2016-12-31,Cargo,Cargo,line,EUR mn,2080.0,,incl. Catering,12,
+2017,2017-12-31,Cargo,Cargo,line,EUR mn,2540.0,,incl. Catering,12,
+2018,2018-12-31,Cargo,Cargo,line,EUR mn,2710.0,,incl. Catering,12,
+2019,2019-12-31,Cargo,Cargo,line,EUR mn,2450.0,,incl. Catering,12,
+2020,2020-12-31,Cargo,Cargo,line,EUR mn,2750.0,,incl. Catering,12,
+2021,2021-12-31,Cargo,Cargo,line,EUR mn,3790.0,,excl. Catering,12,
+2022,2022-12-31,Cargo,Cargo,line,EUR mn,4610.0,,excl. Catering,12,
+2023,2023-12-31,Cargo,Cargo,line,EUR mn,2930.0,,excl. Catering,12,
+2016,2016-12-31,MRO services,MRO Services,line,EUR mn,3340.0,,incl. Catering,13,(1)
+2017,2017-12-31,MRO services,MRO Services,line,EUR mn,3580.0,,incl. Catering,13,(1)
+2018,2018-12-31,MRO services,MRO Services,line,EUR mn,3870.0,,incl. Catering,13,(1)
+2019,2019-12-31,MRO services,MRO Services,line,EUR mn,4640.0,unit_fixed,incl. Catering,13,(1)
+2020,2020-12-31,MRO services,MRO Services,line,EUR mn,2680.0,,incl. Catering,13,(1)
+2021,2021-12-31,MRO services,MRO Services,line,EUR mn,3110.0,,excl. Catering,13,(1)
+2022,2022-12-31,MRO services,MRO Services,line,EUR mn,4200.0,,excl. Catering,13,(1)
+2023,2023-12-31,MRO services,MRO Services,line,EUR mn,4780.0,,excl. Catering,13,(1)
+2016,2016-12-31,Catering,Catering,line,EUR mn,2540.0,,incl. Catering,14,
+2017,2017-12-31,Catering,Catering,line,EUR mn,2420.0,,incl. Catering,14,
+2018,2018-12-31,Catering,Catering,line,EUR mn,2350.0,,incl. Catering,14,
+2019,2019-12-31,Catering,Catering,line,EUR mn,2540.0,,incl. Catering,14,
+2020,2020-12-31,Catering,Catering,line,EUR mn,1090.0,,incl. Catering,14,
+2021,2021-12-31,Catering,Catering,line,EUR mn,0.0,nil,excl. Catering,14,
+2022,2022-12-31,Catering,Catering,line,EUR mn,0.0,nil,excl. Catering,14,
+2023,2023-12-31,Catering,Catering,line,EUR mn,0.0,nil,excl. Catering,14,
+2016,2016-12-31,Other Revenue,Other Revenue,line,EUR mn,740.0,,incl. Catering,15,
+2017,2017-12-31,Other Revenue,Other Revenue,line,EUR mn,710.0,,incl. Catering,15,
+2018,2018-12-31,Other Revenue,Other Revenue,line,EUR mn,690.0,derived,incl. Catering,15,
+2019,2019-12-31,Other Revenue,Other Revenue,line,EUR mn,720.0,,incl. Catering,15,
+2020,2020-12-31,Other Revenue,Other Revenue,line,EUR mn,420.0,,incl. Catering,15,
+2021,2021-12-31,Other Revenue,Other Revenue,line,EUR mn,350.0,,excl. Catering,15,
+2022,2022-12-31,Other Revenue,Other Revenue,line,EUR mn,480.0,,excl. Catering,15,
+2023,2023-12-31,Other Revenue,Other Revenue,line,EUR mn,520.0,,excl. Catering,15,
+2016,2016-12-31,Total Revenue,Total Revenue,subtotal,EUR mn,32830.0,,incl. Catering,16,(2)
+2017,2017-12-31,Total Revenue,Total Revenue,subtotal,EUR mn,36100.0,,incl. Catering,16,(2)
+2018,2018-12-31,Total Revenue,Total Revenue,subtotal,EUR mn,36860.0,,incl. Catering,16,(2)
+2019,2019-12-31,Total Revenue,Total Revenue,subtotal,EUR mn,38140.0,,incl. Catering,16,(2)
+2020,2020-12-31,Total Revenue,Total Revenue,subtotal,EUR mn,14520.0,,incl. Catering,16,(2)
+2021,2021-12-31,Total Revenue,Total Revenue,subtotal,EUR mn,16460.0,,excl. Catering,16,(2)
+2022,2022-12-31,Total Revenue,Total Revenue,subtotal,EUR mn,32130.0,,excl. Catering,16,(2)
+2023,2023-12-31,Total Revenue,Total Revenue,subtotal,EUR mn,36250.0,,excl. Catering,16,(2)
+2016,2016-12-31,Revenue Growth Y/Y,Revenue Growth Y/Y,ratio,fraction,,not_meaningful,incl. Catering,17,
+2017,2017-12-31,Revenue Growth Y/Y,Revenue Growth Y/Y,ratio,fraction,0.1,,incl. Catering,17,
+2018,2018-12-31,Revenue Growth Y/Y,Revenue Growth Y/Y,ratio,fraction,0.021,,incl. Catering,17,
+2019,2019-12-31,Revenue Growth Y/Y,Revenue Growth Y/Y,ratio,fraction,0.035,,incl. Catering,17,
+2020,2020-12-31,Revenue Growth Y/Y,Revenue Growth Y/Y,ratio,fraction,-0.619,,incl. Catering,17,
+2021,2021-12-31,Revenue Growth Y/Y,Revenue Growth Y/Y,ratio,fraction,0.134,,excl. Catering,17,
+2022,2022-12-31,Revenue Growth Y/Y,Revenue Growth Y/Y,ratio,fraction,0.9520000000000001,,excl. Catering,17,
+2023,2023-12-31,Revenue Growth Y/Y,Revenue Growth Y/Y,ratio,fraction,0.128,,excl. Catering,17,
+2016,2016-12-31,Other Operating Income,Other Operating Income,line,EUR mn,2180.0,estimate,incl. Catering,20,
+2017,2017-12-31,Other Operating Income,Other Operating Income,line,EUR mn,2310.0,,incl. Catering,20,
+2018,2018-12-31,Other Operating Income,Other Operating Income,line,EUR mn,1920.0,,incl. Catering,20,
+2019,2019-12-31,Other Operating Income,Other Operating Income,line,EUR mn,2050.0,,incl. Catering,20,
+2020,2020-12-31,Other Operating Income,Other Operating Income,line,EUR mn,2100.0,,incl. Catering,20,
+2021,2021-12-31,Other Operating Income,Other Operating Income,line,EUR mn,2180.0,,excl. Catering,20,
+2022,2022-12-31,Other Operating Income,Other Operating Income,line,EUR mn,2300.0,,excl. Catering,20,
+2023,2023-12-31,Other Operating Income,Other Operating Income,line,EUR mn,2410.0,,excl. Catering,20,
+2016,2016-12-31,Fuel,Fuel,line,EUR mn,-4890.0,euro_format,incl. Catering,22,
+2017,2017-12-31,Fuel,Fuel,line,EUR mn,-5230.0,euro_format,incl. Catering,22,
+2018,2018-12-31,Fuel,Fuel,line,EUR mn,-6090.0,euro_format,incl. Catering,22,
+2019,2019-12-31,Fuel,Fuel,line,EUR mn,-6720.0,euro_format,incl. Catering,22,
+2020,2020-12-31,Fuel,Fuel,line,EUR mn,-1880.0,euro_format,incl. Catering,22,
+2021,2021-12-31,Fuel,Fuel,line,EUR mn,-2700.0,euro_format,excl. Catering,22,
+2022,2022-12-31,Fuel,Fuel,line,EUR mn,-7600.0,euro_format,excl. Catering,22,
+2023,2023-12-31,Fuel,Fuel,line,EUR mn,-7930.0,euro_format,excl. Catering,22,
+2016,2016-12-31,Fees & Charges,Fees and Charges,line,EUR mn,-7610.0,,incl. Catering,23,
+2017,2017-12-31,Fees & Charges,Fees and Charges,line,EUR mn,-8160.0,,incl. Catering,23,
+2018,2018-12-31,Fees & Charges,Fees and Charges,line,EUR mn,-7615.0,,incl. Catering,23,
+2019,2019-12-31,Fees & Charges,Fees and Charges,line,EUR mn,-7700.0,,incl. Catering,23,
+2020,2020-12-31,Fees & Charges,Fees and Charges,line,EUR mn,-3660.0,,incl. Catering,23,
+2021,2021-12-31,Fees & Charges,Fees and Charges,line,EUR mn,-3510.0,,excl. Catering,23,
+2022,2022-12-31,Fees & Charges,Fees and Charges,line,EUR mn,-5515.0,,excl. Catering,23,
+2023,2023-12-31,Fees & Charges,Fees and Charges,line,EUR mn,-6165.0,,excl. Catering,23,
+2016,2016-12-31,Other Cost of Materials,Other Cost of Materials,line,EUR mn,-5240.0,,incl. Catering,24,
+2017,2017-12-31,Other Cost of Materials,Other Cost of Materials,line,EUR mn,-5480.0,,incl. Catering,24,
+2018,2018-12-31,Other Cost of Materials,Other Cost of Materials,line,EUR mn,-5390.0,,incl. Catering,24,
+2019,2019-12-31,Other Cost of Materials,Other Cost of Materials,line,EUR mn,-6010.0,,incl. Catering,24,
+2020,2020-12-31,Other Cost of Materials,Other Cost of Materials,line,EUR mn,-3420.0,,incl. Catering,24,
+2021,2021-12-31,Other Cost of Materials,Other Cost of Materials,line,EUR mn,-3360.0,,excl. Catering,24,
+2022,2022-12-31,Other Cost of Materials,Other Cost of Materials,line,EUR mn,-5120.0,,excl. Catering,24,
+2023,2023-12-31,Other Cost of Materials,Other Cost of Materials,line,EUR mn,-5900.0,,excl. Catering,24,
+2016,2016-12-31,Staff Costs,Staff Costs,line,EUR mn,-7350.0,,incl. Catering,25,
+2017,2017-12-31,Staff Costs,Staff Costs,line,EUR mn,-8140.0,,incl. Catering,25,
+2018,2018-12-31,Staff Costs,Staff Costs,line,EUR mn,-8810.0,,incl. Catering,25,
+2019,2019-12-31,Staff Costs,Staff Costs,line,EUR mn,-9120.0,,incl. Catering,25,
+2020,2020-12-31,Staff Costs,Staff Costs,line,EUR mn,-6440.0,,incl. Catering,25,
+2021,2021-12-31,Staff Costs,Staff Costs,line,EUR mn,-6010.0,,excl. Catering,25,
+2022,2022-12-31,Staff Costs,Staff Costs,line,EUR mn,-7950.0,,excl. Catering,25,
+2023,2023-12-31,Staff Costs,Staff Costs,line,EUR mn,-8660.0,,excl. Catering,25,
+2016,2016-12-31,"Depreciation, amortisation & impairment","Depreciation, Amortisation and Impairment",line,EUR mn,-1780.0,,incl. Catering,26,
+2017,2017-12-31,"Depreciation, amortisation & impairment","Depreciation, Amortisation and Impairment",line,EUR mn,-2070.0,,incl. Catering,26,
+2018,2018-12-31,"Depreciation, amortisation & impairment","Depreciation, Amortisation and Impairment",line,EUR mn,-2180.0,,incl. Catering,26,
+2019,2019-12-31,"Depreciation, amortisation & impairment","Depreciation, Amortisation and Impairment",line,EUR mn,-2850.0,,incl. Catering,26,
+2020,2020-12-31,"Depreciation, amortisation & impairment","Depreciation, Amortisation and Impairment",line,EUR mn,-4490.0,,incl. Catering,26,
+2021,2021-12-31,"Depreciation, amortisation & impairment","Depreciation, Amortisation and Impairment",line,EUR mn,-2410.0,,excl. Catering,26,
+2022,2022-12-31,"Depreciation, amortisation & impairment","Depreciation, Amortisation and Impairment",line,EUR mn,-2290.0,,excl. Catering,26,
+2023,2023-12-31,"Depreciation, amortisation & impairment","Depreciation, Amortisation and Impairment",line,EUR mn,-2240.0,,excl. Catering,26,
+2016,2016-12-31,Other Operating Expenses,Other Operating Expenses,line,EUR mn,-5860.0,,incl. Catering,27,
+2017,2017-12-31,Other Operating Expenses,Other Operating Expenses,line,EUR mn,-6360.0,,incl. Catering,27,
+2018,2018-12-31,Other Operating Expenses,Other Operating Expenses,line,EUR mn,-5865.0,,incl. Catering,27,
+2019,2019-12-31,Other Operating Expenses,Other Operating Expenses,line,EUR mn,-5930.0,,incl. Catering,27,
+2020,2020-12-31,Other Operating Expenses,Other Operating Expenses,line,EUR mn,-4080.0,,incl. Catering,27,
+2021,2021-12-31,Other Operating Expenses,Other Operating Expenses,line,EUR mn,-2970.0,,excl. Catering,27,
+2022,2022-12-31,Other Operating Expenses,Other Operating Expenses,line,EUR mn,-4405.0,,excl. Catering,27,
+2023,2023-12-31,Other Operating Expenses,Other Operating Expenses,line,EUR mn,-5115.0,,excl. Catering,27,
+2016,2016-12-31,Total Operating Expenses,Total Operating Expenses,subtotal,EUR mn,-32730.0,,incl. Catering,28,
+2017,2017-12-31,Total Operating Expenses,Total Operating Expenses,subtotal,EUR mn,-35440.0,,incl. Catering,28,
+2018,2018-12-31,Total Operating Expenses,Total Operating Expenses,subtotal,EUR mn,-35950.0,,incl. Catering,28,
+2019,2019-12-31,Total Operating Expenses,Total Operating Expenses,subtotal,EUR mn,-38330.0,,incl. Catering,28,
+2020,2020-12-31,Total Operating Expenses,Total Operating Expenses,subtotal,EUR mn,-23970.0,,incl. Catering,28,
+2021,2021-12-31,Total Operating Expenses,Total Operating Expenses,subtotal,EUR mn,-20960.0,,excl. Catering,28,
+2022,2022-12-31,Total Operating Expenses,Total Operating Expenses,subtotal,EUR mn,-32880.0,,excl. Catering,28,
+2023,2023-12-31,Total Operating Expenses,Total Operating Expenses,subtotal,EUR mn,-36010.0,,excl. Catering,28,
+2016,2016-12-31,Operating Profit (EBIT),OPERATING PROFIT (EBIT),subtotal,EUR mn,2280.0,,incl. Catering,30,
+2017,2017-12-31,Operating Profit (EBIT),OPERATING PROFIT (EBIT),subtotal,EUR mn,2970.0,,incl. Catering,30,
+2018,2018-12-31,Operating Profit (EBIT),OPERATING PROFIT (EBIT),subtotal,EUR mn,2830.0,,incl. Catering,30,
+2019,2019-12-31,Operating Profit (EBIT),OPERATING PROFIT (EBIT),subtotal,EUR mn,1860.0,,incl. Catering,30,
+2020,2020-12-31,Operating Profit (EBIT),OPERATING PROFIT (EBIT),subtotal,EUR mn,-7350.0,,incl. Catering,30,
+2021,2021-12-31,Operating Profit (EBIT),OPERATING PROFIT (EBIT),subtotal,EUR mn,-2320.0,,excl. Catering,30,
+2022,2022-12-31,Operating Profit (EBIT),OPERATING PROFIT (EBIT),subtotal,EUR mn,1550.0,,excl. Catering,30,
+2023,2023-12-31,Operating Profit (EBIT),OPERATING PROFIT (EBIT),subtotal,EUR mn,2650.0,,excl. Catering,30,
+2016,2016-12-31,Operating Margin %,Operating Margin %,ratio,fraction,0.069,,incl. Catering,31,
+2017,2017-12-31,Operating Margin %,Operating Margin %,ratio,fraction,0.08199999999999999,,incl. Catering,31,
+2018,2018-12-31,Operating Margin %,Operating Margin %,ratio,fraction,0.077,,incl. Catering,31,
+2019,2019-12-31,Operating Margin %,Operating Margin %,ratio,fraction,0.049,,incl. Catering,31,
+2020,2020-12-31,Operating Margin %,Operating Margin %,ratio,fraction,-0.506,,incl. Catering,31,
+2021,2021-12-31,Operating Margin %,Operating Margin %,ratio,fraction,-0.141,,excl. Catering,31,
+2022,2022-12-31,Operating Margin %,Operating Margin %,ratio,fraction,0.048,,excl. Catering,31,
+2023,2023-12-31,Operating Margin %,Operating Margin %,ratio,fraction,0.073,,excl. Catering,31,
+2016,2016-12-31,Financial Income,Financial Income,line,EUR mn,120.0,,incl. Catering,33,
+2017,2017-12-31,Financial Income,Financial Income,line,EUR mn,340.0,,incl. Catering,33,
+2018,2018-12-31,Financial Income,Financial Income,line,EUR mn,180.0,,incl. Catering,33,
+2019,2019-12-31,Financial Income,Financial Income,line,EUR mn,210.0,,incl. Catering,33,
+2020,2020-12-31,Financial Income,Financial Income,line,EUR mn,310.0,,incl. Catering,33,
+2021,2021-12-31,Financial Income,Financial Income,line,EUR mn,190.0,,excl. Catering,33,
+2022,2022-12-31,Financial Income,Financial Income,line,EUR mn,220.0,,excl. Catering,33,
+2023,2023-12-31,Financial Income,Financial Income,line,EUR mn,560.0,,excl. Catering,33,
+2016,2016-12-31,Financial Expenses,Financial Expenses,line,EUR mn,-420.0,,incl. Catering,34,(5)
+2017,2017-12-31,Financial Expenses,Financial Expenses,line,EUR mn,-390.0,,incl. Catering,34,(5)
+2018,2018-12-31,Financial Expenses,Financial Expenses,line,EUR mn,-410.0,,incl. Catering,34,(5)
+2019,2019-12-31,Financial Expenses,Financial Expenses,line,EUR mn,-570.0,,incl. Catering,34,(5)
+2020,2020-12-31,Financial Expenses,Financial Expenses,line,EUR mn,-920.0,,incl. Catering,34,(5)
+2021,2021-12-31,Financial Expenses,Financial Expenses,line,EUR mn,-650.0,,excl. Catering,34,(5)
+2022,2022-12-31,Financial Expenses,Financial Expenses,line,EUR mn,-640.0,,excl. Catering,34,(5)
+2023,2023-12-31,Financial Expenses,Financial Expenses,line,EUR mn,-690.0,,excl. Catering,34,(5)
+2016,2016-12-31,Income Before Taxes,Income Before Taxes,subtotal,EUR mn,1980.0,,incl. Catering,35,
+2017,2017-12-31,Income Before Taxes,Income Before Taxes,subtotal,EUR mn,2920.0,,incl. Catering,35,
+2018,2018-12-31,Income Before Taxes,Income Before Taxes,subtotal,EUR mn,2600.0,,incl. Catering,35,
+2019,2019-12-31,Income Before Taxes,Income Before Taxes,subtotal,EUR mn,1500.0,,incl. Catering,35,
+2020,2020-12-31,Income Before Taxes,Income Before Taxes,subtotal,EUR mn,-7960.0,,incl. Catering,35,
+2021,2021-12-31,Income Before Taxes,Income Before Taxes,subtotal,EUR mn,-2780.0,,excl. Catering,35,
+2022,2022-12-31,Income Before Taxes,Income Before Taxes,subtotal,EUR mn,1130.0,,excl. Catering,35,
+2023,2023-12-31,Income Before Taxes,Income Before Taxes,subtotal,EUR mn,2520.0,,excl. Catering,35,
+2016,2016-12-31,Income Taxes,Income Taxes,line,EUR mn,-510.0,,incl. Catering,36,
+2017,2017-12-31,Income Taxes,Income Taxes,line,EUR mn,-788.0,,incl. Catering,36,
+2018,2018-12-31,Income Taxes,Income Taxes,line,EUR mn,-650.0,,incl. Catering,36,
+2019,2019-12-31,Income Taxes,Income Taxes,line,EUR mn,-420.0,,incl. Catering,36,
+2020,2020-12-31,Income Taxes,Income Taxes,line,EUR mn,1480.0,,incl. Catering,36,
+2021,2021-12-31,Income Taxes,Income Taxes,line,EUR mn,870.0,,excl. Catering,36,
+2022,2022-12-31,Income Taxes,Income Taxes,line,EUR mn,-195.0,,excl. Catering,36,
+2023,2023-12-31,Income Taxes,Income Taxes,line,EUR mn,-420.0,,excl. Catering,36,
+2016,2016-12-31,Effective Tax Rate %,Effective Tax Rate %,ratio,fraction,0.258,,incl. Catering,37,(6)
+2017,2017-12-31,Effective Tax Rate %,Effective Tax Rate %,ratio,fraction,0.27,,incl. Catering,37,(6)
+2018,2018-12-31,Effective Tax Rate %,Effective Tax Rate %,ratio,fraction,0.25,,incl. Catering,37,(6)
+2019,2019-12-31,Effective Tax Rate %,Effective Tax Rate %,ratio,fraction,0.28,,incl. Catering,37,(6)
+2020,2020-12-31,Effective Tax Rate %,Effective Tax Rate %,ratio,fraction,,not_meaningful,incl. Catering,37,(6)
+2021,2021-12-31,Effective Tax Rate %,Effective Tax Rate %,ratio,fraction,,not_meaningful,excl. Catering,37,(6)
+2022,2022-12-31,Effective Tax Rate %,Effective Tax Rate %,ratio,fraction,0.17300000000000001,,excl. Catering,37,(6)
+2023,2023-12-31,Effective Tax Rate %,Effective Tax Rate %,ratio,fraction,0.16699999999999998,,excl. Catering,37,(6)
+2016,2016-12-31,Net Income from Continuing Operations,NET INCOME FROM CONTINUING OPERATIONS,subtotal,EUR mn,1470.0,,incl. Catering,38,
+2017,2017-12-31,Net Income from Continuing Operations,NET INCOME FROM CONTINUING OPERATIONS,subtotal,EUR mn,2132.0,,incl. Catering,38,
+2018,2018-12-31,Net Income from Continuing Operations,NET INCOME FROM CONTINUING OPERATIONS,subtotal,EUR mn,1950.0,,incl. Catering,38,
+2019,2019-12-31,Net Income from Continuing Operations,NET INCOME FROM CONTINUING OPERATIONS,subtotal,EUR mn,1080.0,,incl. Catering,38,
+2020,2020-12-31,Net Income from Continuing Operations,NET INCOME FROM CONTINUING OPERATIONS,subtotal,EUR mn,-6480.0,,incl. Catering,38,
+2021,2021-12-31,Net Income from Continuing Operations,NET INCOME FROM CONTINUING OPERATIONS,subtotal,EUR mn,-1910.0,,excl. Catering,38,
+2022,2022-12-31,Net Income from Continuing Operations,NET INCOME FROM CONTINUING OPERATIONS,subtotal,EUR mn,935.0,,excl. Catering,38,
+2023,2023-12-31,Net Income from Continuing Operations,NET INCOME FROM CONTINUING OPERATIONS,subtotal,EUR mn,2100.0,,excl. Catering,38,
+2016,2016-12-31,"Discontinued Ops, net of tax","Gains/(Losses) from Discontinued Ops, net of tax",line,EUR mn,0.0,nil,incl. Catering,39,(7)
+2017,2017-12-31,"Discontinued Ops, net of tax","Gains/(Losses) from Discontinued Ops, net of tax",line,EUR mn,0.0,nil,incl. Catering,39,(7)
+2018,2018-12-31,"Discontinued Ops, net of tax","Gains/(Losses) from Discontinued Ops, net of tax",line,EUR mn,0.0,nil,incl. Catering,39,(7)
+2019,2019-12-31,"Discontinued Ops, net of tax","Gains/(Losses) from Discontinued Ops, net of tax",line,EUR mn,0.0,nil,incl. Catering,39,(7)
+2020,2020-12-31,"Discontinued Ops, net of tax","Gains/(Losses) from Discontinued Ops, net of tax",line,EUR mn,0.0,nil,incl. Catering,39,(7)
+2021,2021-12-31,"Discontinued Ops, net of tax","Gains/(Losses) from Discontinued Ops, net of tax",line,EUR mn,-210.0,,excl. Catering,39,(7)
+2022,2022-12-31,"Discontinued Ops, net of tax","Gains/(Losses) from Discontinued Ops, net of tax",line,EUR mn,-90.0,,excl. Catering,39,(7)
+2023,2023-12-31,"Discontinued Ops, net of tax","Gains/(Losses) from Discontinued Ops, net of tax",line,EUR mn,180.0,,excl. Catering,39,(7)
+2016,2016-12-31,Net Income,NET INCOME,subtotal,EUR mn,1470.0,,incl. Catering,40,
+2017,2017-12-31,Net Income,NET INCOME,subtotal,EUR mn,2132.0,,incl. Catering,40,
+2018,2018-12-31,Net Income,NET INCOME,subtotal,EUR mn,1950.0,,incl. Catering,40,
+2019,2019-12-31,Net Income,NET INCOME,subtotal,EUR mn,1080.0,,incl. Catering,40,
+2020,2020-12-31,Net Income,NET INCOME,subtotal,EUR mn,-6480.0,,incl. Catering,40,
+2021,2021-12-31,Net Income,NET INCOME,subtotal,EUR mn,-2120.0,,excl. Catering,40,
+2022,2022-12-31,Net Income,NET INCOME,subtotal,EUR mn,845.0,,excl. Catering,40,
+2023,2023-12-31,Net Income,NET INCOME,subtotal,EUR mn,2280.0,,excl. Catering,40,
+2016,2016-12-31,Less: Non-controlling Interests,Less: Non-controlling Interests,line,EUR mn,-36.0,,incl. Catering,41,
+2017,2017-12-31,Less: Non-controlling Interests,Less: Non-controlling Interests,line,EUR mn,-32.0,,incl. Catering,41,
+2018,2018-12-31,Less: Non-controlling Interests,Less: Non-controlling Interests,line,EUR mn,-31.0,,incl. Catering,41,
+2019,2019-12-31,Less: Non-controlling Interests,Less: Non-controlling Interests,line,EUR mn,-17.0,,incl. Catering,41,
+2020,2020-12-31,Less: Non-controlling Interests,Less: Non-controlling Interests,line,EUR mn,21.0,,incl. Catering,41,
+2021,2021-12-31,Less: Non-controlling Interests,Less: Non-controlling Interests,line,EUR mn,-4.0,,excl. Catering,41,
+2022,2022-12-31,Less: Non-controlling Interests,Less: Non-controlling Interests,line,EUR mn,-11.0,,excl. Catering,41,
+2023,2023-12-31,Less: Non-controlling Interests,Less: Non-controlling Interests,line,EUR mn,-17.0,,excl. Catering,41,
+2016,2016-12-31,Net Income Attributable to Shareholders,NET INCOME ATTRIBUTABLE TO SHAREHOLDERS,subtotal,EUR mn,1434.0,,incl. Catering,42,
+2017,2017-12-31,Net Income Attributable to Shareholders,NET INCOME ATTRIBUTABLE TO SHAREHOLDERS,subtotal,EUR mn,2100.0,,incl. Catering,42,
+2018,2018-12-31,Net Income Attributable to Shareholders,NET INCOME ATTRIBUTABLE TO SHAREHOLDERS,subtotal,EUR mn,1919.0,,incl. Catering,42,
+2019,2019-12-31,Net Income Attributable to Shareholders,NET INCOME ATTRIBUTABLE TO SHAREHOLDERS,subtotal,EUR mn,1063.0,,incl. Catering,42,
+2020,2020-12-31,Net Income Attributable to Shareholders,NET INCOME ATTRIBUTABLE TO SHAREHOLDERS,subtotal,EUR mn,-6459.0,,incl. Catering,42,
+2021,2021-12-31,Net Income Attributable to Shareholders,NET INCOME ATTRIBUTABLE TO SHAREHOLDERS,subtotal,EUR mn,-2124.0,,excl. Catering,42,
+2022,2022-12-31,Net Income Attributable to Shareholders,NET INCOME ATTRIBUTABLE TO SHAREHOLDERS,subtotal,EUR mn,834.0,,excl. Catering,42,
+2023,2023-12-31,Net Income Attributable to Shareholders,NET INCOME ATTRIBUTABLE TO SHAREHOLDERS,subtotal,EUR mn,2263.0,,excl. Catering,42,
+2016,2016-12-31,Basic EPS,Basic EPS,line,EUR per share,3.09,,incl. Catering,44,
+2017,2017-12-31,Basic EPS,Basic EPS,line,EUR per share,4.46,,incl. Catering,44,
+2018,2018-12-31,Basic EPS,Basic EPS,line,EUR per share,4.06,,incl. Catering,44,
+2019,2019-12-31,Basic EPS,Basic EPS,line,EUR per share,2.23,,incl. Catering,44,
+2020,2020-12-31,Basic EPS,Basic EPS,line,EUR per share,-10.93,,incl. Catering,44,
+2021,2021-12-31,Basic EPS,Basic EPS,line,EUR per share,-2.69,,excl. Catering,44,
+2022,2022-12-31,Basic EPS,Basic EPS,line,EUR per share,0.7,,excl. Catering,44,
+2023,2023-12-31,Basic EPS,Basic EPS,line,EUR per share,1.89,,excl. Catering,44,
+2016,2016-12-31,Diluted EPS,Diluted EPS,line,EUR per share,3.09,,incl. Catering,45,(8)
+2017,2017-12-31,Diluted EPS,Diluted EPS,line,EUR per share,4.46,,incl. Catering,45,(8)
+2018,2018-12-31,Diluted EPS,Diluted EPS,line,EUR per share,4.06,,incl. Catering,45,(8)
+2019,2019-12-31,Diluted EPS,Diluted EPS,line,EUR per share,2.23,,incl. Catering,45,(8)
+2020,2020-12-31,Diluted EPS,Diluted EPS,line,EUR per share,-10.93,,incl. Catering,45,(8)
+2021,2021-12-31,Diluted EPS,Diluted EPS,line,EUR per share,-2.69,,excl. Catering,45,(8)
+2022,2022-12-31,Diluted EPS,Diluted EPS,line,EUR per share,0.7,,excl. Catering,45,(8)
+2023,2023-12-31,Diluted EPS,Diluted EPS,line,EUR per share,1.84,,excl. Catering,45,(8)
+2016,2016-12-31,Wtd. Avg Shares - Basic (mn),Wtd. Avg Shares - Basic (mn),line,mn shares,464.5,,incl. Catering,46,
+2017,2017-12-31,Wtd. Avg Shares - Basic (mn),Wtd. Avg Shares - Basic (mn),line,mn shares,470.5,,incl. Catering,46,
+2018,2018-12-31,Wtd. Avg Shares - Basic (mn),Wtd. Avg Shares - Basic (mn),line,mn shares,473.1,,incl. Catering,46,
+2019,2019-12-31,Wtd. Avg Shares - Basic (mn),Wtd. Avg Shares - Basic (mn),line,mn shares,476.0,,incl. Catering,46,
+2020,2020-12-31,Wtd. Avg Shares - Basic (mn),Wtd. Avg Shares - Basic (mn),line,mn shares,591.0,,incl. Catering,46,
+2021,2021-12-31,Wtd. Avg Shares - Basic (mn),Wtd. Avg Shares - Basic (mn),line,mn shares,790.4,,excl. Catering,46,
+2022,2022-12-31,Wtd. Avg Shares - Basic (mn),Wtd. Avg Shares - Basic (mn),line,mn shares,1195.4,,excl. Catering,46,
+2023,2023-12-31,Wtd. Avg Shares - Basic (mn),Wtd. Avg Shares - Basic (mn),line,mn shares,1196.1,,excl. Catering,46,
+2016,2016-12-31,Wtd. Avg Shares - Diluted (mn),Wtd. Avg Shares - Diluted (mn),line,mn shares,464.5,,incl. Catering,47,
+2017,2017-12-31,Wtd. Avg Shares - Diluted (mn),Wtd. Avg Shares - Diluted (mn),line,mn shares,470.5,,incl. Catering,47,
+2018,2018-12-31,Wtd. Avg Shares - Diluted (mn),Wtd. Avg Shares - Diluted (mn),line,mn shares,473.1,,incl. Catering,47,
+2019,2019-12-31,Wtd. Avg Shares - Diluted (mn),Wtd. Avg Shares - Diluted (mn),line,mn shares,476.0,,incl. Catering,47,
+2020,2020-12-31,Wtd. Avg Shares - Diluted (mn),Wtd. Avg Shares - Diluted (mn),line,mn shares,591.0,,incl. Catering,47,
+2021,2021-12-31,Wtd. Avg Shares - Diluted (mn),Wtd. Avg Shares - Diluted (mn),line,mn shares,790.4,,excl. Catering,47,
+2022,2022-12-31,Wtd. Avg Shares - Diluted (mn),Wtd. Avg Shares - Diluted (mn),line,mn shares,1196.8,,excl. Catering,47,
+2023,2023-12-31,Wtd. Avg Shares - Diluted (mn),Wtd. Avg Shares - Diluted (mn),line,mn shares,1228.3,,excl. Catering,47,
+2016,2016-12-31,Dividend Per Share (DPS),Dividend Per Share (DPS),line,EUR per share,0.5,,incl. Catering,48,(9)
+2017,2017-12-31,Dividend Per Share (DPS),Dividend Per Share (DPS),line,EUR per share,0.8,,incl. Catering,48,(9)
+2018,2018-12-31,Dividend Per Share (DPS),Dividend Per Share (DPS),line,EUR per share,0.8,,incl. Catering,48,(9)
+2019,2019-12-31,Dividend Per Share (DPS),Dividend Per Share (DPS),line,EUR per share,0.0,nil,incl. Catering,48,(9)
+2020,2020-12-31,Dividend Per Share (DPS),Dividend Per Share (DPS),line,EUR per share,0.0,nil,incl. Catering,48,(9)
+2021,2021-12-31,Dividend Per Share (DPS),Dividend Per Share (DPS),line,EUR per share,0.0,nil,excl. Catering,48,(9)
+2022,2022-12-31,Dividend Per Share (DPS),Dividend Per Share (DPS),line,EUR per share,0.0,nil,excl. Catering,48,(9)
+2023,2023-12-31,Dividend Per Share (DPS),Dividend Per Share (DPS),line,EUR per share,0.3,,excl. Catering,48,(9)
