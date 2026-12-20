@@ -1,23 +1,23 @@
-id,issue,sheet_and_row,evidence,fix
-1,Banner and metadata above the table,"LHA GY Equity, rows 1-6",Header only starts at row 7; a default read uses the banner as the column name,Read with header=None and slice from row 7
-2,Period header split over two rows,"LHA GY Equity, rows 7-8","'FY 2016' in row 7, '12/31/2016' in row 8",Build one fiscal_year integer column
-3,Dates stored as text,"LHA GY Equity, row 8",'12/31/2016' is a string in month/day/year order,Parse with format %m/%d/%Y
-4,Numbers stored as text with thousands commas,"LHA GY Equity, C10:J48","133 cells such as '24,130.0'","Strip commas, convert to float"
-5,Negatives shown in brackets,"LHA GY Equity, e.g. rows 23-28","85 cells such as '(7,610.0)'",Remove brackets and make negative
-6,European number format with trailing minus,"LHA GY Equity, row 22 Fuel","'4.890,0-' vs 4,890.0 in COST DETAIL C6","Remove dots, comma to decimal point, trailing minus to negative"
-7,Leading and trailing spaces,"LHA GY Equity, row 12 Cargo","8 cells such as ' 2,080.0 '",strip()
-8,Estimate flag attached to a value,"LHA GY Equity, C20","'2,180.0 e'","Strip the flag, keep the value, record estimate_flag"
-9,"Unit error (x1,000)","LHA GY Equity, F13 MRO FY2019","4,640,000 vs 4,640.0 in REVENUE DETAIL F8 and SEGMENTS F9; revenue lines sum to total only with 4,640","Divide by 1,000"
-10,Missing value '#N/A N/A',"LHA GY Equity, E15 Other Revenue FY2018",Total less the other four lines = 690.0; REVENUE DETAIL E10 = 690.0,Fill with 690.0 and flag as derived
-11,Dash placeholders,"LHA GY Equity, H14:J14, C39:G39, F48:I48",12 cells with the dash character,Set to 0 (nil) and flag
-12,'NM' text,"LHA GY Equity, C17, G37:H37","No prior year, or a pre-tax loss",Leave empty and recompute the ratios
-13,Percentages stored as text,"LHA GY Equity, rows 17, 31, 37",21 cells such as '10.0%',Do not use; recompute ratios from clean numbers
-14,Duplicate Total Revenue row,"LHA GY Equity, rows 16 and 18",Same label and all eight values identical,"Drop row 18, keep row 16"
-15,Subtotals and ratios mixed with line items,"LHA GY Equity, rows 16, 28, 30, 35, 38, 40, 42 (subtotals); 17, 31, 37 (ratios)",Summing a column would double count,"Add a row_type column (line, subtotal, ratio)"
-16,Footnote markers in column B,"LHA GY Equity, B13, B16, B18, B34, B37, B39, B45, B48","Markers (1), (2), (5) to (9); notes (3) and (4) do not exist",Move to a footnote column; note the gap
-17,Revenue basis break (Catering),"LHA GY Equity, row 16, footnote (2)","FY2016-20 include Catering, FY2021+ exclude it, not restated",Add a basis flag and build an ex-Catering series
-18,Dictionary codes missing,"LOOKUP TABLES, A13 and A27",Blank codes for Fees & Charges and Non-controlling Interests; IS_LHA_09 and IS_LHA_23 are absent,Assign IS_LHA_09 and IS_LHA_23 by sequence; IFERROR fallback in Excel
-19,Labels differ from the dictionary,LHA GY Equity col A vs LOOKUP TABLES col B,'Fees and Charges' vs 'Fees & Charges'; 'MRO Services' vs 'MRO services'; trailing space; discontinued ops label is longer,Standardise labels; judgement call on the discontinued ops label
-20,Duplicate Europe row,"REVENUE DETAIL, rows 14 and 20",Identical values; Europe would be counted twice,Drop row 20
-21,Regional detail does not foot in FY2018,"REVENUE DETAIL, E14:E19 vs E21","Regions sum to 27,360 vs 27,240 (+120)",Flag it; assess in Stage 6
-22,Segment structure changes in FY2021,SEGMENTS,Network Airlines and Eurowings become Passenger Airlines; Catering disappears,Use the mapping table to build a comparable view (Stage 3)
+id,issue,sheet_and_row,evidence,fix,status
+1,Banner and metadata above the table,"LHA GY Equity, rows 1-6",Header only starts at row 7; a default read uses the banner as the column name,Read with header=None and slice from row 7,Fixed in Stage 2
+2,Period header split over two rows,"LHA GY Equity, rows 7-8","'FY 2016' in row 7, '12/31/2016' in row 8",Build one fiscal_year integer column,Fixed in Stage 2
+3,Dates stored as text,"LHA GY Equity, row 8",'12/31/2016' is a string in month/day/year order,Parse with format %m/%d/%Y,Fixed in Stage 2
+4,Numbers stored as text with thousands commas,"LHA GY Equity, C10:J48","133 cells such as '24,130.0'","Strip commas, convert to float",Fixed in Stage 2
+5,Negatives shown in brackets,"LHA GY Equity, e.g. rows 23-28","85 cells such as '(7,610.0)'",Remove brackets and make negative,Fixed in Stage 2
+6,European number format with trailing minus,"LHA GY Equity, row 22 Fuel","'4.890,0-' vs 4,890.0 in COST DETAIL C6","Remove dots, comma to decimal point, trailing minus to negative",Fixed in Stage 2
+7,Leading and trailing spaces,"LHA GY Equity, row 12 Cargo","8 cells such as ' 2,080.0 '",strip(),Fixed in Stage 2
+8,Estimate flag attached to a value,"LHA GY Equity, C20","'2,180.0 e'","Strip the flag, keep the value, record estimate_flag",Fixed in Stage 2
+9,"Unit error (x1,000)","LHA GY Equity, F13 MRO FY2019","4,640,000 vs 4,640.0 in REVENUE DETAIL F8 and SEGMENTS F9; revenue lines sum to total only with 4,640","Divide by 1,000",Fixed in Stage 2
+10,Missing value '#N/A N/A',"LHA GY Equity, E15 Other Revenue FY2018",Total less the other four lines = 690.0; REVENUE DETAIL E10 = 690.0,Fill with 690.0 and flag as derived,Fixed in Stage 2
+11,Dash placeholders,"LHA GY Equity, H14:J14, C39:G39, F48:I48",12 cells with the dash character,Set to 0 (nil) and flag,Fixed in Stage 2
+12,'NM' text,"LHA GY Equity, C17, G37:H37","No prior year, or a pre-tax loss",Leave empty and recompute the ratios,Fixed in Stage 2
+13,Percentages stored as text,"LHA GY Equity, rows 17, 31, 37",21 cells such as '10.0%',Do not use; recompute ratios from clean numbers,Fixed in Stage 2
+14,Duplicate Total Revenue row,"LHA GY Equity, rows 16 and 18",Same label and all eight values identical,"Drop row 18, keep row 16",Fixed in Stage 2
+15,Subtotals and ratios mixed with line items,"LHA GY Equity, rows 16, 28, 30, 35, 38, 40, 42 (subtotals); 17, 31, 37 (ratios)",Summing a column would double count,"Add a row_type column (line, subtotal, ratio)",Fixed in Stage 2
+16,Footnote markers in column B,"LHA GY Equity, B13, B16, B18, B34, B37, B39, B45, B48","Markers (1), (2), (5) to (9); notes (3) and (4) do not exist",Move to a footnote column; note the gap,Fixed in Stage 2
+17,Revenue basis break (Catering),"LHA GY Equity, row 16, footnote (2)","FY2016-20 include Catering, FY2021+ exclude it, not restated",Add a basis flag and build an ex-Catering series,"Flagged in Stage 2, restated series in Stage 3"
+18,Dictionary codes missing,"LOOKUP TABLES, A13 and A27",Blank codes for Fees & Charges and Non-controlling Interests; IS_LHA_09 and IS_LHA_23 are absent,Assign IS_LHA_09 and IS_LHA_23 by sequence; IFERROR fallback in Excel,To do in Stage 3
+19,Labels differ from the dictionary,LHA GY Equity col A vs LOOKUP TABLES col B,'Fees and Charges' vs 'Fees & Charges'; 'MRO Services' vs 'MRO services'; trailing space; discontinued ops label is longer,Standardise labels; judgement call on the discontinued ops label,Fixed in Stage 2
+20,Duplicate Europe row,"REVENUE DETAIL, rows 14 and 20",Identical values; Europe would be counted twice,Drop row 20,To do in Stage 6
+21,Regional detail does not foot in FY2018,"REVENUE DETAIL, E14:E19 vs E21","Regions sum to 27,360 vs 27,240 (+120)",Flag it; assess in Stage 6,To do in Stage 6
+22,Segment structure changes in FY2021,SEGMENTS,Network Airlines and Eurowings become Passenger Airlines; Catering disappears,Use the mapping table to build a comparable view (Stage 3),To do in Stage 3
