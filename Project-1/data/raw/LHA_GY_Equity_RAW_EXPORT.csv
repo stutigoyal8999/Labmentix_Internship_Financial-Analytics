@@ -1,0 +1,60 @@
+Terminal extract (synthetic),,,,,,,,,
+LHA GY Equity     -     DEUTSCHE LUFTHANSA AG,,,,,,,,,
+Income Statement   |   Standardized   |   Periodicity: Fiscal Year,,,,,,,,,
+Currency: EUR        Units: Millions (except per share)        FYE: 31 December (calendar fiscal year),,,,,,,,,
+*** SYNTHETIC SAMPLE DATA - GENERATED FOR CLASSROOM TRAINING. NOT ACTUAL BLOOMBERG OUTPUT OR COMPANY RESULTS. ***,,,,,,,,,
+,,,,,,,,,
+In Millions of EUR except Per Share,,FY 2016,FY 2017,FY 2018,FY 2019,FY 2020,FY 2021,FY 2022,FY 2023
+,,12/31/2016,12/31/2017,12/31/2018,12/31/2019,12/31/2020,12/31/2021,12/31/2022,12/31/2023
+,,,,,,,,,
+Revenue,,,,,,,,,
+     Passenger,,"24,130.0","26,850.0","27,240.0","27,790.0","7,580.0","9,210.0","22,840.0","28,020.0"
+     Cargo,," 2,080.0 "," 2,540.0 "," 2,710.0 "," 2,450.0 "," 2,750.0 "," 3,790.0 "," 4,610.0 "," 2,930.0 "
+     MRO Services,(1),"3,340.0","3,580.0","3,870.0","4,640,000","2,680.0","3,110.0","4,200.0","4,780.0"
+     Catering,,"2,540.0","2,420.0","2,350.0","2,540.0","1,090.0",—,—,—
+     Other Revenue,,740.0,710.0,#N/A N/A,720.0,420.0,350.0,480.0,520.0
+  Total Revenue,(2),"32,830.0","36,100.0","36,860.0","38,140.0","14,520.0","16,460.0","32,130.0","36,250.0"
+  Revenue Growth Y/Y,,NM,10.0%,2.1%,3.5%,-61.9%,13.4%,95.2%,12.8%
+  Total Revenue,(2),"32,830.0","36,100.0","36,860.0","38,140.0","14,520.0","16,460.0","32,130.0","36,250.0"
+,,,,,,,,,
+  Other Operating Income,,"2,180.0 e","2,310.0","1,920.0","2,050.0","2,100.0","2,180.0","2,300.0","2,410.0"
+  Operating Expenses,,,,,,,,,
+        Fuel,,"4.890,0-","5.230,0-","6.090,0-","6.720,0-","1.880,0-","2.700,0-","7.600,0-","7.930,0-"
+        Fees and Charges,,"(7,610.0)","(8,160.0)","(7,615.0)","(7,700.0)","(3,660.0)","(3,510.0)","(5,515.0)","(6,165.0)"
+        Other Cost of Materials,,"(5,240.0)","(5,480.0)","(5,390.0)","(6,010.0)","(3,420.0)","(3,360.0)","(5,120.0)","(5,900.0)"
+        Staff Costs,,"(7,350.0)","(8,140.0)","(8,810.0)","(9,120.0)","(6,440.0)","(6,010.0)","(7,950.0)","(8,660.0)"
+"        Depreciation, Amortisation and Impairment",,"(1,780.0)","(2,070.0)","(2,180.0)","(2,850.0)","(4,490.0)","(2,410.0)","(2,290.0)","(2,240.0)"
+        Other Operating Expenses,,"(5,860.0)","(6,360.0)","(5,865.0)","(5,930.0)","(4,080.0)","(2,970.0)","(4,405.0)","(5,115.0)"
+  Total Operating Expenses,,"(32,730.0)","(35,440.0)","(35,950.0)","(38,330.0)","(23,970.0)","(20,960.0)","(32,880.0)","(36,010.0)"
+,,,,,,,,,
+  OPERATING PROFIT (EBIT),,"2,280.0","2,970.0","2,830.0","1,860.0","(7,350.0)","(2,320.0)","1,550.0","2,650.0"
+  Operating Margin %,,6.9%,8.2%,7.7%,4.9%,-50.6%,-14.1%,4.8%,7.3%
+,,,,,,,,,
+  Financial Income,,120.0,340.0,180.0,210.0,310.0,190.0,220.0,560.0
+  Financial Expenses,(5),(420.0),(390.0),(410.0),(570.0),(920.0),(650.0),(640.0),(690.0)
+  Income Before Taxes,,"1,980.0","2,920.0","2,600.0","1,500.0","(7,960.0)","(2,780.0)","1,130.0","2,520.0"
+  Income Taxes,,(510.0),(788.0),(650.0),(420.0),"1,480.0",870.0,(195.0),(420.0)
+  Effective Tax Rate %,(6),25.8%,27.0%,25.0%,28.0%,NM,NM,17.3%,16.7%
+  NET INCOME FROM CONTINUING OPERATIONS,,"1,470.0","2,132.0","1,950.0","1,080.0","(6,480.0)","(1,910.0)",935.0,"2,100.0"
+"  Gains/(Losses) from Discontinued Ops, net of tax",(7),—,—,—,—,—,(210.0),(90.0),180.0
+  NET INCOME,,"1,470.0","2,132.0","1,950.0","1,080.0","(6,480.0)","(2,120.0)",845.0,"2,280.0"
+  Less: Non-controlling Interests,,(36.0),(32.0),(31.0),(17.0),21.0,(4.0),(11.0),(17.0)
+  NET INCOME ATTRIBUTABLE TO SHAREHOLDERS,,"1,434.0","2,100.0","1,919.0","1,063.0","(6,459.0)","(2,124.0)",834.0,"2,263.0"
+,,,,,,,,,
+  Basic EPS,,3.09,4.46,4.06,2.23,(10.93),(2.69),0.70,1.89
+  Diluted EPS,(8),3.09,4.46,4.06,2.23,(10.93),(2.69),0.70,1.84
+  Wtd. Avg Shares - Basic (mn),,464.5,470.5,473.1,476.0,591.0,790.4,"1,195.4","1,196.1"
+  Wtd. Avg Shares - Diluted (mn),,464.5,470.5,473.1,476.0,591.0,790.4,"1,196.8","1,228.3"
+  Dividend Per Share (DPS),(9),0.50,0.80,0.80,—,—,—,—,0.30
+,,,,,,,,,
+"Source: synthetic standardized financials, generated for classroom use.",,,,,,,,,
+(1) Value shown as extracted from the terminal; confirm the reporting unit against the sheet header before use.,,,,,,,,,
+(2) FY2016-FY2020 include Catering (LSG) revenue. From FY2021 Catering is reported as discontinued and excluded from revenue; earlier years are NOT restated in this extract.,,,,,,,,,
+(5) FY2019 onward reflects IFRS 16 lease accounting; prior years are not restated.,,,,,,,,,
+(6) NM where the company made a pre-tax loss. FY2020-FY2021 show tax credits.,,,,,,,,,
+(7) FY2021-FY2022: catering operating result and separation costs. FY2023: one-time gain on completing the catering disposal.,,,,,,,,,
+(8) Diluted EPS equals basic EPS in loss years (potential shares are anti-dilutive).,,,,,,,,,
+(9) No dividend was paid for FY2019-FY2022; state stabilisation support in 2020 came with dividend restrictions.,,,,,,,,,
+e = estimate flag attached by the terminal to the value.   Some rows carry the number format of the local export.,,,,,,,,,
+"NM = not meaningful.   #N/A N/A, n.a. = field not available for this period.   — or - = nil or not reported.",,,,,,,,,
+These figures are synthetic training data and must not be presented as actual company results. Accounting treatment is simplified for teaching.,,,,,,,,,
